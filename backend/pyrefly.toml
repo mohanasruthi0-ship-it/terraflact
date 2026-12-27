@@ -1,0 +1,6 @@
+# Pyrefly Configuration for Backend
+search-path = [
+    ".",
+    ".."
+]
+
