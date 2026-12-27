@@ -185,5 +185,5 @@ DATABASE_URL=sqlite:///crop_yield_platform.db
 ---
 
 ## Official Repository & Branch
-- **GitHub Repository:** [`https://github.com/Modepalli-Ravindra/Terraflect.git`](https://github.com/Modepalli-Ravindra/Terraflect.git)
+- **GitHub Repository:** [`https://github.com/Modepalli-Ravindra/Terraflect.git`]((https://github.com/mohanasruthi0-ship-it/terraflact))
 - **Active Feature Branch:** `main`
